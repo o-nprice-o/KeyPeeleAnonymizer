@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Release" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="KeyPeeleAnonymizer/KeyPeeleAnonymizer.vcxproj" Id="4da7adf3-e616-4da2-85d8-2ab4449fe397" />
+</Solution>
